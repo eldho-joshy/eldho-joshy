@@ -5,6 +5,7 @@
 <p align="center">
   <a href="mailto:eldhojoshy2006@gmail.com"><img src="https://img.shields.io/badge/Email-eldhojoshy2006@gmail.com-22d3ee?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1020" alt="Email" /></a>
   <a href="https://linkedin.com/in/eldho-joshy"><img src="https://img.shields.io/badge/LinkedIn-Eldho%20Joshy-a78bfa?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020" alt="LinkedIn" /></a>
+  <a href="https://eldho-joshy.github.io/index.html"><img src="https://img.shields.io/badge/Portfolio-Eldho%20Joshy-34d399?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0b1020" alt="Portfolio" /></a>
 </p>
 
 <p align="center"><img src="assets/ticker.svg" width="100%" alt="Data analytics, data science, Python, SQL, Power BI, machine learning, statistics, geospatial data" /></p>

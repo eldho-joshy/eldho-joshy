@@ -10,7 +10,7 @@
 
 <p align="center"><img src="assets/ticker.svg" width="100%" alt="Data analytics, data science, Python, SQL, Power BI, machine learning, statistics, geospatial data" /></p>
 
-## ▸ 01 · About
+## ▸ **01 · ABOUT**
 
 - 🎓 BCA student specializing in Artificial Intelligence and Data Science
 - 📊 Interested in Data Analytics, Business Intelligence and Data Science
@@ -24,7 +24,7 @@ I enjoy transforming raw datasets into useful insights and building data-driven 
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-## ▸ 02 · Featured Projects
+## ▸ **02 · FEATURED PROJECTS**
 
 <p align="center">
   <a href="https://eldho-joshy.github.io/kerala-rainfall-extremes/"><img src="assets/card-kerala.svg" width="49%" alt="Kerala Rainfall Extremes: three rainfall products agree on totals in all 14 districts but on yearly 7-day extremes in only 4. Opens the interactive map." /></a>
@@ -88,7 +88,7 @@ An interactive personal finance analytics application that analyzes transactions
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-## ▸ 03 · Technical Stack
+## ▸** 03 · TECHNICAL STACKS**
 
 <p align="center">
   <img src="assets/stack.svg" width="100%" alt="Languages: Python, SQL, R, Java, C, HTML. Data analysis and BI: Pandas, NumPy, SciPy, Power BI, DAX, Matplotlib, Seaborn, Streamlit. Machine learning and statistics: Scikit-learn, EDA, anomaly detection, statistical analysis, bootstrap resampling. Data and tools: MySQL, Google Earth Engine, geospatial data, Git, VS Code, Google Colab." />
@@ -96,7 +96,7 @@ An interactive personal finance analytics application that analyzes transactions
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-## ▸ 04 · GitHub Analytics
+## ▸ **04 · GITHUB ANALYTICS**
 
 <p align="center">
   <img src="https://github.com/eldho-joshy/eldho-joshy/blob/main/github-metrics.svg?raw=true" alt="GitHub statistics" />
@@ -104,7 +104,7 @@ An interactive personal finance analytics application that analyzes transactions
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-## ▸ 05 · My Data Approach
+## ▸ **05 · MY DATA APROACHES**
 
 <p align="center">
   <img src="assets/pipeline.svg" width="100%" alt="Five steps: collect and understand, clean and preprocess, explore, visualize and design KPIs, insights and decisions." />
@@ -114,7 +114,7 @@ An interactive personal finance analytics application that analyzes transactions
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-## ▸ 06 · Certifications
+## ▸ **06 · CERTIFICATIONS**
 
 - VOIS Internship: Conversational Data Analysis with LLMs — AICTE, Vodafone Idea Foundation & Edunet Foundation
 - Artificial Intelligence Internship — AICTE & Edunet Foundation
@@ -122,7 +122,7 @@ An interactive personal finance analytics application that analyzes transactions
 - IBM SkillsBuild — Data Analytics
 - IBM Watson Assistant Certification
 
-## ▸ 07 · Currently Strengthening
+## ▸ **07 · CURRENTLY STRENGTHENING**
 
 - Advanced SQL: joins, subqueries, and query optimization
 - Power BI data modeling and DAX

@@ -1,34 +1,40 @@
-<h1 align="center">Hi, I'm Eldho Joshy</h1>
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/eldho-joshy/eldho-joshy/main/led.svg" />
+  <img src="assets/hero.svg" width="100%" alt="Eldho Joshy: data analytics, business intelligence, machine learning" />
 </p>
 
 <p align="center">
-  <em>Turning raw data into meaningful insights through analytics, visualization, and machine learning.</em>
+  <a href="mailto:eldhojoshy2006@gmail.com"><img src="https://img.shields.io/badge/Email-eldhojoshy2006@gmail.com-22d3ee?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1020" alt="Email" /></a>
+  <a href="https://linkedin.com/in/eldho-joshy"><img src="https://img.shields.io/badge/LinkedIn-Eldho%20Joshy-a78bfa?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020" alt="LinkedIn" /></a>
 </p>
 
----
+<p align="center"><img src="assets/ticker.svg" width="100%" alt="Data analytics, data science, Python, SQL, Power BI, machine learning, statistics, geospatial data" /></p>
 
-## 👨‍💻 About Me
+## ▸ 01 · About
 
 - 🎓 BCA student specializing in Artificial Intelligence and Data Science
-- 📊 Interested in Data Analytics, Business Intelligence, and Data Science
-- 🐍 Working with Python, Pandas, NumPy, and Scikit-learn
-- 📈 Building interactive dashboards using Power BI and Streamlit
-- 🗄️ Practicing SQL, data cleaning, exploratory data analysis, and visualization
+- 📊 Interested in Data Analytics, Business Intelligence and Data Science
+- 🐍 Working with Python, Pandas, NumPy, SciPy and Scikit-learn
+- 🌧️ Benchmarking climate data products for Kerala with Google Earth Engine
+- 📈 Building interactive dashboards with Power BI and Streamlit
+- 🗄️ Practicing SQL, data cleaning, exploratory data analysis and visualization
 - 📍 Kerala, India
 
 I enjoy transforming raw datasets into useful insights and building data-driven applications that help people understand patterns and make better decisions.
 
-## 📫 Connect with Me
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-- 📧 Email: [eldhojoshy2006@gmail.com](mailto:eldhojoshy2006@gmail.com)
-- 🔗 LinkedIn: [Eldho Joshy](https://linkedin.com/in/eldho-joshy)
-- 💻 GitHub: [@eldho-joshy](https://github.com/eldho-joshy)
+## ▸ 02 · Featured Projects
 
+<p align="center">
+  <a href="https://eldho-joshy.github.io/kerala-rainfall-extremes/"><img src="assets/card-kerala.svg" width="49%" alt="Kerala Rainfall Extremes: three rainfall products agree on totals in all 14 districts but on yearly 7-day extremes in only 4. Opens the interactive map." /></a>
+  <a href="https://github.com/eldho-joshy/Salary-Prediction-using-Machine-Learning"><img src="assets/card-income.svg" width="49%" alt="Income Classification on the UCI Adult dataset: random forest 85.8% accuracy versus a 76.1% baseline. Opens the repository." /></a>
+</p>
 
-## 📌 Featured Projects
+<p align="center">
+  <a href="https://eldho-joshy.github.io/kerala-rainfall-extremes/">Interactive map</a> ·
+  <a href="https://github.com/eldho-joshy/kerala-rainfall-extremes">Kerala rainfall code &amp; findings</a> ·
+  <a href="https://github.com/eldho-joshy/Salary-Prediction-using-Machine-Learning">Income classification code</a>
+</p>
 
 ### 💰 Personal Finance Advisor with AI Analysis
 
@@ -79,71 +85,35 @@ An interactive personal finance analytics application that analyzes transactions
 
 🔗 [View Project on GitHub](https://github.com/eldho-joshy/Event_Data_Analysis_Project)
 
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
+## ▸ 03 · Technical Stack
 
-## 🛠️ Technical Stack
-
-### 💻 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,c,java,r,html" />
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="Languages: Python, SQL, R, Java, C, HTML. Data analysis and BI: Pandas, NumPy, SciPy, Power BI, DAX, Matplotlib, Seaborn, Streamlit. Machine learning and statistics: Scikit-learn, EDA, anomaly detection, statistical analysis, bootstrap resampling. Data and tools: MySQL, Google Earth Engine, geospatial data, Git, VS Code, Google Colab." />
 </p>
 
-### 🗄️ Databases
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql" />
-</p>
-
-### 📊 Data Analysis and Visualization
-
-<p>
-  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-Visualization-11557c?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Power%20BI-Business%20Intelligence-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/DAX-Data%20Modeling-1F6FEB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Streamlit-Interactive%20Apps-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-</p>
-
-### 🤖 Machine Learning
-
-<p>
-  <img src="https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/EDA-Exploratory%20Analysis-0A66C2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Anomaly%20Detection-Statistical%20%26%20ML-6A5ACD?style=for-the-badge" />
-</p>
-
-### ⚙️ Tools and Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,vscode" />
-  <img src="https://cdn.simpleicons.org/googlecolab/F9AB00" height="48" alt="Google Colab" />
-</p>
-
-
-
-## 📈 GitHub Analytics
+## ▸ 04 · GitHub Analytics
 
 <p align="center">
   <img src="https://github.com/eldho-joshy/eldho-joshy/blob/main/github-metrics.svg?raw=true" alt="GitHub statistics" />
 </p>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-## 🔄 My Data Approach
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=2000&pause=500&color=00C853&center=true&vCenter=true&width=650&lines=Data+Collection+%26+Understanding;Data+Cleaning+%26+Preprocessing;Exploratory+Data+Analysis+(EDA);KPI+Design+%26+Visualization;Business+Insights+%26+Decision+Support" alt="Data analysis workflow" />
-</p>
+## ▸ 05 · My Data Approach
 
 <p align="center">
-  Structured. Sequential. Decision-Oriented.
+  <img src="assets/pipeline.svg" width="100%" alt="Five steps: collect and understand, clean and preprocess, explore, visualize and design KPIs, insights and decisions." />
 </p>
 
----
+<p align="center">Structured. Sequential. Decision-oriented.</p>
 
-## 📜 Certifications
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+## ▸ 06 · Certifications
 
 - VOIS Internship: Conversational Data Analysis with LLMs — AICTE, Vodafone Idea Foundation & Edunet Foundation
 - Artificial Intelligence Internship — AICTE & Edunet Foundation
@@ -151,15 +121,13 @@ An interactive personal finance analytics application that analyzes transactions
 - IBM SkillsBuild — Data Analytics
 - IBM Watson Assistant Certification
 
----
+## ▸ 07 · Currently Strengthening
 
-## 🚀 Currently Strengthening
-
-- Advanced SQL: Joins, subqueries, and query optimization
+- Advanced SQL: joins, subqueries, and query optimization
 - Power BI data modeling and DAX
 - Business KPI design
-- Machine learning foundations
+- Statistical inference and time series
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 <h3 align="center">Data becomes valuable when transformed into decisions.</h3>

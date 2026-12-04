@@ -87,7 +87,7 @@ An interactive personal finance analytics application that analyzes transactions
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-## ▸** 03 · TECHNICAL STACKS**
+## ▸ **03 · TECHNICAL STACKS**
 
 <p align="center">
   <img src="assets/stack.svg" width="100%" alt="Languages: Python, SQL, R, Java, C, HTML. Data analysis and BI: Pandas, NumPy, SciPy, Power BI, DAX, Matplotlib, Seaborn, Streamlit. Machine learning and statistics: Scikit-learn, EDA, anomaly detection, statistical analysis, bootstrap resampling. Data and tools: MySQL, Google Earth Engine, geospatial data, Git, VS Code, Google Colab." />

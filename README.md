@@ -1,13 +1,10 @@
 <p align="center">
   <img src="assets/hero.svg" width="100%" alt="Eldho Joshy: data analytics, business intelligence, machine learning" />
 </p>
-
 <p align="center">
-  <a href="mailto:eldhojoshy2006@gmail.com"><img src="assets/icon-email.svg" width="56" alt="Email" title="Email" /></a>
-  &nbsp;&nbsp;
-  <a href="https://linkedin.com/in/eldho-joshy"><img src="assets/icon-linkedin.svg" width="56" alt="LinkedIn" title="LinkedIn" /></a>
-  &nbsp;&nbsp;
-  <a href="https://eldho-joshy.github.io/index.html"><img src="assets/icon-portfolio.svg" width="56" alt="Portfolio" title="Portfolio" /></a>
+  <a href="mailto:eldhojoshy2006@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email" /></a>
+  <a href="https://linkedin.com/in/eldho-joshy"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
+  <a href="https://eldho-joshy.github.io/index.html"><img src="assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>
 </p>
 
 <p align="center"><img src="assets/ticker.svg" width="100%" alt="Data analytics, data science, Python, SQL, Power BI, machine learning, statistics, geospatial data" /></p>

@@ -15,6 +15,7 @@
 - 📊 Interested in Data Analytics, Business Intelligence and Data Science
 - 🐍 Working with Python, Pandas, NumPy, SciPy and Scikit-learn
 - 🌧️ Benchmarking climate data products for Kerala with Google Earth Engine
+- 🌫️ Testing whether weather helps forecast air quality in Kerala
 - 📈 Building interactive dashboards with Power BI and Streamlit
 - 🗄️ Practicing SQL, data cleaning, exploratory data analysis and visualization
 - 📍 Kerala, India
@@ -26,14 +27,19 @@ I enjoy transforming raw datasets into useful insights and building data-driven 
 ## ▸ **02 · FEATURED PROJECTS**
 
 <p align="center">
+  <a href="https://github.com/eldho-joshy/kerala-aqi-forecast"><img src="assets/card-aqi.svg" width="49%" alt="Kerala AQI Forecast: adding ERA5 weather to next-day air-quality forecasts in eight Kerala cities did not reliably help. Opens the repository." /></a>
   <a href="https://eldho-joshy.github.io/kerala-rainfall-extremes/"><img src="assets/card-kerala.svg" width="49%" alt="Kerala Rainfall Extremes: three rainfall products agree on totals in all 14 districts but on yearly 7-day extremes in only 4. Opens the interactive map." /></a>
-  <a href="https://github.com/eldho-joshy/Salary-Prediction-using-Machine-Learning"><img src="assets/card-income.svg" width="49%" alt="Income Classification on the UCI Adult dataset: random forest 85.8% accuracy versus a 76.1% baseline. Opens the repository." /></a>
 </p>
 
 <p align="center">
+  <a href="https://github.com/eldho-joshy/adult-income-classification"><img src="assets/card-income.svg" width="49%" alt="Income Classification on the UCI Adult dataset: random forest 85.8% accuracy versus a 76.1% baseline. Opens the repository." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/eldho-joshy/kerala-aqi-forecast">AQI forecast code &amp; findings</a> ·
   <a href="https://eldho-joshy.github.io/kerala-rainfall-extremes/">Interactive map</a> ·
   <a href="https://github.com/eldho-joshy/kerala-rainfall-extremes">Kerala rainfall code &amp; findings</a> ·
-  <a href="https://github.com/eldho-joshy/Salary-Prediction-using-Machine-Learning">Income classification code</a>
+  <a href="https://github.com/eldho-joshy/adult-income-classification">Income classification code</a>
 </p>
 
 ### 💰 Personal Finance Advisor with AI Analysis
